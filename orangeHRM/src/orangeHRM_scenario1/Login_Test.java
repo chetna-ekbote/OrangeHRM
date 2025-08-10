@@ -68,7 +68,7 @@ public class Login_Test {
 			test.addScreenCaptureFromPath(SSpath);
 			login.logout();
 			login.sleep();
-			test.pass("LogIn sucessfully");
+			test.pass("LogIn sucessfully.");
 			
 
 
